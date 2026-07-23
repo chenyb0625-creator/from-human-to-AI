@@ -1,0 +1,58 @@
+name: 研究任务与评测设计
+description: 提出可证伪假设、实验、AI 评测任务或长期研究切口
+title: "[研究任务] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        好的研究任务应说明认知出发点、系统假设、对照条件、成功与失败标准，而不只是描述一个理想能力。
+  - type: input
+    id: related
+    attributes:
+      label: 相关章节
+      placeholder: 文件路径、章节标题或链接
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 研究问题
+      description: 希望检验的核心问题是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: cognitive_basis
+    attributes:
+      label: 认知出发点
+      description: 这一任务从人的什么能力、机制、限制或失败模式得到启发？
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: 任务或实验设计
+      description: 说明输入、环境、参与者或模型、对照组、过程和输出。
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 成功、失败与反证标准
+      description: 什么观察支持假设，什么观察会削弱或推翻假设？
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: 混淆因素、风险与伦理边界
+      description: 哪些替代解释、数据偏差或现实风险需要控制？
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: 相关研究与资源
+      description: 论文、数据集、基准、代码或已有实验。
+    validations:
+      required: false
+

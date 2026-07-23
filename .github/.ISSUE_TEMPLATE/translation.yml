@@ -1,0 +1,54 @@
+name: 翻译任务
+description: 认领或审阅英文摘要、章节翻译与双语术语
+title: "[Translation] "
+body:
+  - type: dropdown
+    id: task_type
+    attributes:
+      label: 任务类型
+      options:
+        - 新增英文摘要
+        - 完整章节翻译
+        - 现有翻译审校
+        - 双语术语统一
+        - 其他语言翻译
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原文位置
+      placeholder: 文件路径或链接
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: 目标语言
+      placeholder: English
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 计划范围
+      description: 说明准备翻译或审校的章节，以及预计如何拆分工作。
+    validations:
+      required: true
+  - type: textarea
+    id: terminology
+    attributes:
+      label: 术语与疑难点
+      description: 列出需要统一或讨论的认知科学、哲学和 AI 术语。
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 质量确认
+      options:
+        - label: 我会保留原文的认识论限定，不把开放假设翻译成既定事实。
+          required: true
+        - label: 如果使用 AI 辅助翻译，我会逐段人工审校并在 Pull Request 中披露。
+          required: true
+

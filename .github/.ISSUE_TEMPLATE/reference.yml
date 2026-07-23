@@ -1,0 +1,60 @@
+name: 资料、事实与概念修正
+description: 补充可靠来源，或修正文中的事实、术语、链接与论证问题
+title: "[资料/修正] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮助项目变得更准确。请尽可能提供可核查来源，并区分事实修正、理论争议和个人判断。
+  - type: input
+    id: location
+    attributes:
+      label: 涉及位置
+      description: 请填写文件路径、章节标题或对应链接。
+      placeholder: 例如 part-1-human-cognition/chapters/05-memory.md 的“工作记忆”一节
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 事实或数据错误
+        - 概念或术语问题
+        - 论证过度或遗漏边界
+        - 缺少重要参考资料
+        - 链接、格式或文字问题
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前内容及问题
+      description: 请说明原文表达和你认为存在的问题。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议修改
+      description: 可以给出替代表述、补充段落或修改方向。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据与来源
+      description: 请提供作者、标题、年份、DOI 或链接，并说明来源如何支持你的建议。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，确认没有明显重复。
+          required: true
+        - label: 我已尽力核查所提供的来源真实存在且与问题相关。
+          required: true
+
