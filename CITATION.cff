@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "如果你在研究、教学或项目中使用本项目，请引用以下信息。"
+title: "从认知出发发展人工智能：人类认知与下一代 AI 开放课程"
+type: software
+authors:
+  - name: "cyb0625"
+    affiliation: "Independent student researcher"
+abstract: "一套从人类认知能力、隐式计算与有限智能的工程取舍出发，分析现有人工智能能力边界并探索下一代 AI 架构的开放课程与研究资料集。"
+version: "0.1.0"
+date-released: "2026-07-22"
+license: CC-BY-SA-4.0
+keywords:
+  - artificial intelligence
+  - cognitive science
+  - cognitive architecture
+  - bounded rationality
+  - embodied cognition
+  - human-AI interaction
+  - AI safety
+  - open course
